@@ -11,12 +11,16 @@ trois à quatre pages, `RAPPORT.md`.
 
 | Moment | Étape |
 |---|---|
-| séance 6 | annonce du rendu et remise de la liste des API ; l'équipe et l'API se choisissent d'ici la séance 10 |
-| séance 10 | lancement : équipe définitive, API retenue, dépôt Git créé, enseignant et équipe relectrice ajoutés comme collaborateurs, invitations acceptées avant la séance 11, premier commit avec le projet, le `pubspec.yaml` et le `pubspec.lock` |
-| avant la séance 11 | validation d'une API hors de la liste par l'enseignant, si l'équipe en choisit une |
-| séance 11 | atelier, revue de code croisée ; en fin de séance, une application qui compile et un écran relié à ses données |
-| séance 12 | atelier, point technique sur un sujet choisi en séance 11 |
-| fin février 2027 | dépôt de l'application et du rapport ; jour et heure annoncés dès que la date de la séance 12 est connue |
+| séance 6 | Présentation du rendu, liste des API |
+| séance 10 | Lancement du projet en fin de séance : équipe, API, dépôt Git, premier commit |
+| avant la séance 11 | Invitations acceptées, API hors liste validée par l'enseignant |
+| séance 11 | Atelier, revue de code croisée |
+| séance 12 | Atelier, point technique |
+| fin février 2027 | Dépôt de l'application et du rapport, jour et heure annoncés avec la date de la séance 12 |
+
+L'enseignant et l'équipe relectrice sont invités comme collaborateurs du dépôt Git créé en séance
+10. Son premier commit contient le projet, le `pubspec.yaml` et le `pubspec.lock`. En fin de séance
+11, l'application compile et un écran affiche des données de l'API.
 
 Les deux séances d'atelier comptent huit heures, dont cinq heures et demie de travail en équipe ;
 le reste va aux tests, à la revue croisée, au point technique et au bilan. Les semaines qui suivent
