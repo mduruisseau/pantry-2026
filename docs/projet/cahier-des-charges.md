@@ -1,8 +1,8 @@
 # Rendu final · cahier des charges
 
 Le rendu final reprend ce qui a été vu sur Pantry, sur une **autre API** et avec des maquettes
-libres : une transposition, pas un copier-coller. Il fait **toute la note** du module. Il se
-travaille en équipe de deux ou trois, principalement pendant les séances 11 et 12.
+libres : une transposition, pas un copier-coller. Il fait **l'essentiel de la note** du module.
+Il se travaille seul ou en équipe de deux à quatre, principalement pendant les séances 11 et 12.
 
 Le rendu comporte deux pièces, dans un même dépôt Git : **l'application**, et un **rapport** de
 trois à quatre pages, `RAPPORT.md`.
@@ -87,11 +87,12 @@ Une API hors de la liste est possible. Elle doit être validée par l'enseignant
 
 ## Évaluation
 
-Le rendu final, application et rapport, fait toute la note du module, selon la
-[grille de notation](grille-evaluation.md). Les TP ne sont pas notés.
+Le rendu final, application et rapport, fait l'essentiel de la note du module, selon la
+[grille de notation](grille-evaluation.md). Les TP poussés sur le fork comptent pour une petite
+part.
 
-La note du rendu est une note d'équipe, la même pour chacun de ses membres. Elle tient compte du
-nombre de membres de l'équipe.
+Tous les membres d'une équipe reçoivent la même note pour le rendu. La correction tient compte du
+nombre de membres.
 
 **Commit noté.** Le dernier commit de la branche `main` poussé avant l'échéance, dans le dépôt
 relevé en séance 10. Un commit poussé après l'échéance n'est pas regardé.

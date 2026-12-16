@@ -1,6 +1,7 @@
 # Rendu final · grille de notation
 
-Le rendu est noté sur 20. Il fait toute la note du module. La note est une note d'équipe.
+Le rendu est noté sur 20. Il fait l'essentiel de la note du module, les TP une petite part. Tous
+les membres d'une équipe reçoivent la même note pour le rendu.
 
 Chaque critère se vérifie sur le dépôt rendu, par la manipulation ou la lecture indiquée.
 
